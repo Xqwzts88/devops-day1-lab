@@ -2,16 +2,16 @@ name: First workflow
 
 on:
 
-push:
+  push:
 
 jobs:
 
-hello:
+  hello:
 
-runs-on: ubuntu-latest
+    runs-on: ubuntu-latest
 
-steps:
+    steps:
 
-- name: Print greeting
+      - name: Print greeting
 
-run: echo "Hello from GitHub Actions"
+    run: echo "Hello from GitHub Actions"
